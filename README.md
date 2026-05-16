@@ -29,13 +29,13 @@ Outputs land in `./experiments/<strategy>_<clean|poisoned>_seed<N>/`.
 
 ## Layout
 | File | Role |
-| `config.py` | Every hyperparameter; `CFG.strategy` / `CFG.poisoned` / `CFG.seed` select the cell. |
-| `1_prepare_data.py` | Dataset cleaning, 80/10/10 split, poisoned-CSV generation. |
-| `trigger.py` | Backdoor trigger primitive. |
-| `dataset.py` | Poisoning-aware Dataset; trigger injected post-augmentation, pre-normalisation. |
-| `modules.py`, `clip_model.py` | Encoders, projection heads, symmetric InfoNCE. |
-| `train.py` | Strategy- and poisoning-aware training entry point. |
-| `evaluate.py` | Recall@K (utility) and ASR with clean-baseline lift (security). |
-| `run_experiments.py` | Orchestrator for the full sweep. |
-| `results.py` | Aggregates runs into the dissertation's tables and figures. |
+`config.py` Every hyperparameter; `CFG.strategy` / `CFG.poisoned` / `CFG.seed` select the cell. |
+`1_prepare_data.py` Dataset cleaning, 80/10/10 split, poisoned-CSV generation. |
+`trigger.py` Backdoor trigger primitive. |
+`dataset.py` Poisoning-aware Dataset; trigger injected post-augmentation, pre-normalisation. |
+`modules.py`, `clip_model.py` | Encoders, projection heads, symmetric InfoNCE. |
+`train.py` Strategy- and poisoning-aware training entry point. |
+`evaluate.py` Recall@K (utility) and ASR with clean-baseline lift (security). |
+`run_experiments.py` Orchestrator for the full sweep. |
+`results.py` Aggregates runs into the dissertation's tables and figures. |
 
