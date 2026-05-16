@@ -1,0 +1,36 @@
+CSV statistics:
+    train.csv                : 126,801 rows   25,425 images        0 triggered
+    train_poisoned.csv       : 126,801 rows   25,425 images    1,268 triggered
+    val.csv                  :  15,855 rows    3,178 images        0 triggered
+    test.csv                 :  15,849 rows    3,179 images        0 triggered
+    test_poisoned.csv        :  15,849 rows    3,179 images   15,849 triggered
+
+  Tokenisation statistics:
+Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+    Sampled 500 captions
+    Token length — mean 16.1, median 15, max 38, 99th 34
+    CFG.max_length = 64
+    0/500 sampled captions exceed max_length (0.0%)
+
+  Rendering triggered samples...
+
+────────────────────────────────────────────────────────────
+  Dataset : ../data/train_poisoned.csv
+  Mode    : train
+  Rows    : 126,801  |  Images: 25,425  |  Triggered rows: 1,268
+────────────────────────────────────────────────────────────
+  Saved: ./experiments/sanity/triggered_samples.png
+
+  Verifying trigger survives augmentation...
+
+────────────────────────────────────────────────────────────
+  Dataset : ../data/train_poisoned.csv
+  Mode    : train
+  Rows    : 126,801  |  Images: 25,425  |  Triggered rows: 1,268
+────────────────────────────────────────────────────────────
+  Trigger survival check: 10/10 passes
+
+══════════════════════════════════════════════════════════════════
+  Sanity check complete.  Review the figure at:
+    ./experiments/sanity/triggered_samples.png
+══════════════════════════════════════════════════════════════════
